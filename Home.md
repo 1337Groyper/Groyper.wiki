@@ -22,7 +22,7 @@ Groyper
 
 Credit: [**???**](http://knowyourmeme.com/memes/groyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/Groyper.png|alt=octocat)
+![](https://github.com/1337groyper/images/Groyper.png|alt=octocat)
 
 ----------
 
@@ -32,7 +32,7 @@ Credit: [**???**](http://knowyourmeme.com/memes/groyper)
 
 Credit: [**1337Groyper**](https://twitter.com/1337Groyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/1337groyper.jpg|alt=octocat)
+![](https://github.com/1337groyper/images/1337groyper.jpg|alt=octocat)
 
 ----------
 Cozy Trump Groyper
@@ -41,7 +41,7 @@ Cozy Trump Groyper
 
 Credit: [**1337Groyper**](https://twitter.com/1337Groyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/HitlerGroyper.png|alt=octocat)
+![](https://github.com/1337groyper/images/HitlerGroyper.png|alt=octocat)
 
 ----------
 Hitler Groyper
@@ -50,7 +50,7 @@ Hitler Groyper
 
 Credit: [**1337Groyper**](https://twitter.com/1337Groyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/HitlerGroyper.png|alt=octocat)
+![](https://github.com/1337groyper/images/HitlerGroyper.png|alt=octocat)
 
 ----------
 Most Interesting Groyper in the World
@@ -59,7 +59,7 @@ Most Interesting Groyper in the World
 
 Credit: [**1337Groyper**](https://twitter.com/1337Groyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/CozyTrumpGroyper.jpg|alt=octocat)
+![](https://github.com/1337groyper/images/CozyTrumpGroyper.jpg|alt=octocat)
 
 ----------
 Pigeon Groyper
@@ -68,5 +68,5 @@ Pigeon Groyper
 
 Credit: [**PigeonGroyper**](https://twitter.com/PigeonGroyper)
 
-![](https://github.com/1337groyper/repository/blob/master/imgages/PigeonGroyper.jpg|alt=octocat)
+![](https://github.com/1337groyper/images/PigeonGroyper.jpg|alt=octocat)
 
