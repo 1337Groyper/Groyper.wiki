@@ -59,7 +59,7 @@ Most Interesting Groyper in the World
 
 Credit: [**1337Groyper**](https://twitter.com/1337Groyper)
 
-[[https://github.com/1337Groyper/Groyper/blob/master/images/MostInterestingGroyper.png|alt=octocat)
+[[https://github.com/1337Groyper/Groyper/blob/master/images/MostInterestingGroyper.png|alt=octocat]]
 
 ----------
 Pigeon Groyper
